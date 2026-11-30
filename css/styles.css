@@ -5458,9 +5458,15 @@ span.badge-mini {
   z-index: 2;
   overflow: hidden;
   border-radius: 20px;
-  /* Smooth 4-edge radial feather so video melts seamlessly into #1856F3 */
-  mask-image: radial-gradient(ellipse 90% 82% at 50% 50%, rgba(0, 0, 0, 1) 42%, rgba(0, 0, 0, 0.55) 68%, rgba(0, 0, 0, 0) 94%);
-  -webkit-mask-image: radial-gradient(ellipse 90% 82% at 50% 50%, rgba(0, 0, 0, 1) 42%, rgba(0, 0, 0, 0.55) 68%, rgba(0, 0, 0, 0) 94%);
+  /* Dual-axis linear edge fade (top/bottom + left/right) to eliminate straight cut lines */
+  -webkit-mask-image:
+    linear-gradient(to bottom, transparent 0%, #000 22%, #000 78%, transparent 100%),
+    linear-gradient(to right, transparent 0%, #000 18%, #000 82%, transparent 100%);
+  -webkit-mask-composite: source-in;
+  mask-image:
+    linear-gradient(to bottom, transparent 0%, #000 22%, #000 78%, transparent 100%),
+    linear-gradient(to right, transparent 0%, #000 18%, #000 82%, transparent 100%);
+  mask-composite: intersect;
 }
 
 .ssf-video-media {
@@ -5477,8 +5483,8 @@ span.badge-mini {
   border: none;
   outline: none;
   background: transparent;
-  /* Exact color match to footer #1856F3 */
-  filter: brightness(0.94) saturate(1.12) contrast(1.06);
+  /* Shift cyan-blue closer to footer #1856F3 */
+  filter: hue-rotate(6deg) brightness(1.06) saturate(1.12) contrast(1.02);
   opacity: 0;
   transition: opacity 0.55s ease-in-out;
   will-change: opacity;
