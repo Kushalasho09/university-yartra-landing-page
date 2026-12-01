@@ -452,69 +452,6 @@
       guidePdf: 'assets/pdfs/Germany_Country_Guide_University_Yatra_v2.pdf',
       ftGuidePdf: 'assets/pdfs/Germany_Country_Guide_University_Yatra_v2.pdf'
     },
-    'Ireland': {
-      flag: '🇮🇪',
-      name: 'Ireland',
-      currency: 'EUR',
-      fx: 'EUR 1 = Rs. 100',
-      levels: {
-        "Bachelor's": {
-          directTotal: '≈ ₹75.0 L',
-          ftAvailable: false,
-          ftTotal: 'Direct Only',
-          ftSavings: 'Direct Only',
-          directLabel: 'Direct (3 yr)',
-          ftLabel: 'Not Available',
-          rows: [
-            { label: 'Tuition (EUR 12,000/yr)', direct: 'EUR 36,000 (Rs. 36,00,000)', ft: '-' },
-            { label: 'Living (EUR 12,000/yr)', direct: 'EUR 36,000 (Rs. 36,00,000)', ft: '-' },
-            { label: 'Insurance (EUR 500/yr)', direct: 'EUR 1,500 (Rs. 1,50,000)', ft: '-' },
-            { label: 'IRP Registration (EUR 300/yr)', direct: 'EUR 900 (Rs. 90,000)', ft: '-' },
-            { label: 'One-time (D Visa + Flight)', direct: 'EUR 560 (Rs. 56,000)', ft: '-' }
-          ]
-        },
-        "Master's": {
-          directTotal: '≈ ₹36.7 L',
-          ftAvailable: true,
-          ftTotal: '≈ ₹35.0 L',
-          ftSavings: '≈ ₹1.7 L',
-          directLabel: 'Direct (1 yr on campus)',
-          ftLabel: 'Fast Track (6 mo India + 1 yr campus)',
-          rows: [
-            { label: 'Tuition (Fast Track prog.)', direct: 'EUR 23,314 (Rs. 23,31,400)', ft: 'India Rs. 4,50,000 + EUR 17,151 (Rs. 17,15,100, 26% off)' },
-            { label: 'Living (EUR 12,000/yr)', direct: 'EUR 12,000 (Rs. 12,00,000)', ft: 'EUR 12,000 (Rs. 12,00,000) (same)' },
-            { label: 'Insurance + IRP', direct: 'EUR 800 (Rs. 80,000)', ft: 'EUR 800 (Rs. 80,000)' },
-            { label: 'One-time (D Visa + Flight)', direct: 'EUR 560 (Rs. 56,000)', ft: 'EUR 560 (Rs. 56,000)' }
-          ]
-        },
-        "MBA": {
-          directTotal: '≈ ₹28.4 L',
-          ftAvailable: false,
-          ftTotal: 'Direct Only',
-          ftSavings: 'Direct Only',
-          directLabel: 'Direct (1 yr)',
-          ftLabel: 'Not Available',
-          rows: [
-            { label: 'Tuition (EUR 15,000/yr)', direct: 'EUR 15,000 (Rs. 15,00,000)', ft: '-' },
-            { label: 'Living (EUR 12,000/yr)', direct: 'EUR 12,000 (Rs. 12,00,000)', ft: '-' },
-            { label: 'Insurance + IRP', direct: 'EUR 800 (Rs. 80,000)', ft: '-' },
-            { label: 'One-time (D Visa + Flight)', direct: 'EUR 560 (Rs. 56,000)', ft: '-' }
-          ]
-        }
-      },
-      timeline: {
-        directPrep: '~7-8 months (admission, funds, insurance, visa)',
-        recommendedIntake: 'September 2027 (Main) | 2-yr Stay-Back Scheme',
-        directWait: '~7-8 months before going abroad',
-        ftStart: 'Master\'s only: Starts within weeks online from India (6 mo)',
-        ftMove: 'Early start + stronger visa case, then 1 yr on campus'
-      },
-      extraNote: 'Fast Track is available for Master\'s only in Ireland. Bachelor\'s and MBA are Direct-only.',
-      disclaimer: 'Costs, intakes, scholarships and rules change - always verify with the university and Irish immigration (ISD). All figures are planning estimates; scholarship amounts depend on merit and the university.',
-      intake: 'September 2027 (Main)',
-      guidePdf: 'assets/pdfs/UK_Country_Guide_University_Yatra_v1.pdf',
-      ftGuidePdf: 'assets/pdfs/UK_Country_Guide_University_Yatra_v1.pdf'
-    },
     'Other': {
       flag: '🌐',
       name: 'Other',
@@ -539,7 +476,6 @@
     'France': '<strong>France Intakes:</strong> Main: <span class="intake-date-range">September–October</span> &bull; Additional: <span class="intake-date-range">January</span>',
     'Australia': '<strong>Australia Intakes:</strong> Main: <span class="intake-date-range">February/March</span>, <span class="intake-date-range">July</span>',
     'Finland': '<strong>Finland Intakes:</strong> Main: Autumn (<span class="intake-date-range">September–October</span>) &bull; Additional: <span class="intake-date-range">January</span>',
-    'Ireland': '<strong>Ireland Intakes:</strong> Main: <span class="intake-date-range">September–October</span>',
     'Other': '<strong>Other Destinations:</strong> Multiple flexible intakes across Europe, Asia &amp; overseas'
   };
 
@@ -551,7 +487,6 @@
     'USA': '<svg class="flag-svg" viewBox="0 0 32 32" xmlns="http://www.w3.org/2000/svg"><rect width="32" height="32" fill="#FFFDF5"/><path d="M0 3H32M0 8H32M0 13H32M0 18H32M0 23H32M0 28H32" stroke="#B22234" stroke-width="2.6"/><rect width="15" height="16" fill="#3C3B6E"/><circle cx="4" cy="4" r="1" fill="#fff"/><circle cx="11" cy="4" r="1" fill="#fff"/><circle cx="7.5" cy="8" r="1" fill="#fff"/><circle cx="4" cy="12" r="1" fill="#fff"/><circle cx="11" cy="12" r="1" fill="#fff"/></svg>',
     'France': '<svg class="flag-svg" viewBox="0 0 32 32" xmlns="http://www.w3.org/2000/svg"><path d="M0 0H11V32H0Z" fill="#002654"/><path d="M11 0H21V32H11Z" fill="#FFFFFF"/><path d="M21 0H32V32H21Z" fill="#ED2939"/></svg>',
     'Finland': '<svg class="flag-svg" viewBox="0 0 32 32" xmlns="http://www.w3.org/2000/svg"><rect width="32" height="32" fill="#FFFDF5"/><path d="M0 13H32V19H0Z" fill="#003580"/><path d="M10 0H16V32H10Z" fill="#003580"/></svg>',
-    'Ireland': '<svg class="flag-svg" viewBox="0 0 32 32" xmlns="http://www.w3.org/2000/svg"><path d="M0 0H11V32H0Z" fill="#169B62"/><path d="M11 0H21V32H11Z" fill="#FFFFFF"/><path d="M21 0H32V32H21Z" fill="#FF883E"/></svg>',
     'Other': '<svg class="flag-svg" viewBox="0 0 32 32" xmlns="http://www.w3.org/2000/svg"><circle cx="16" cy="16" r="15" fill="#1856F3" stroke="#0A1230" stroke-width="1.8"/><ellipse cx="16" cy="16" rx="7" ry="14.5" fill="none" stroke="#C8FF3E" stroke-width="1.6"/><line x1="1.5" y1="16" x2="30.5" y2="16" stroke="#C8FF3E" stroke-width="1.6"/><line x1="3.5" y1="10" x2="28.5" y2="10" stroke="#FFFDF5" stroke-width="1.4"/><line x1="3.5" y1="22" x2="28.5" y2="22" stroke="#FFFDF5" stroke-width="1.4"/></svg>'
   };
 
@@ -750,9 +685,10 @@
 
   function formatTimelineLabel(val) {
     if (val === 'immediate') return 'Immediate Start';
-    if (val === 'fall-2027') return 'Fall 2027 (Sep-Oct)';
-    if (val === 'jan-2028' || val === 'spring-2028') return 'January 2028';
-    return val || 'Fall 2027 (Sep-Oct)';
+    if (val === 'spring-2027') return 'Spring 2027 (Mar-Apr-May)';
+    if (val === 'fall-2027') return 'Fall 2027 (Aug-Sep-Oct)';
+    if (val === 'winter-2028') return 'Winter 2028 (Jan-Feb)';
+    return val || 'Fall 2027 (Aug-Sep-Oct)';
   }
 
   let lastLeadInfo = { name: 'Student' };
@@ -942,19 +878,23 @@
 
       const tl = cData.timeline || {};
       const tlCardW = hasFT ? 250 : tableW;
-      const tlCardH = 86;
+      const tlWrapCols = hasFT ? 46 : 90;
+      const dIntakeLines = wrapLines('Intake: ' + (tl.recommendedIntake || ''), tlWrapCols);
+      const dPrepLines = wrapLines('Prep: ' + (tl.directPrep || ''), tlWrapCols);
+      const dWaitLines = wrapLines('Wait: ' + (tl.directWait || ''), tlWrapCols);
+      const fStartLines = hasFT ? wrapLines(tl.ftStart || '', 46) : [];
+      const fMoveLines = hasFT ? wrapLines(tl.ftMove || '', 46) : [];
+      const maxTlLines = Math.max(
+        dIntakeLines.length + dPrepLines.length + dWaitLines.length,
+        hasFT ? (fStartLines.length + fMoveLines.length + 1) : 0
+      );
+      const tlCardH = Math.max(86, maxTlLines * 11 + 36);
 
       // Direct Timeline Card
       page.drawRectangle({ x: tableLeft, y: curY - tlCardH, width: tlCardW, height: tlCardH, color: C_CARD_BG, borderColor: C_BORDER, borderWidth: 0.8 });
       page.drawText('Direct Route Timeline', { x: tableLeft + 10, y: curY - 16, size: 9, font: fontBold, color: C_DARK });
       let dy = curY - 30;
-      wrapLines('Intake: ' + (tl.recommendedIntake || ''), hasFT ? 46 : 90).forEach(ln => {
-        page.drawText(ln, { x: tableLeft + 10, y: dy, size: 7.8, font: fontReg, color: C_MUTED }); dy -= 11;
-      });
-      wrapLines('Prep: ' + (tl.directPrep || ''), hasFT ? 46 : 90).forEach(ln => {
-        page.drawText(ln, { x: tableLeft + 10, y: dy, size: 7.8, font: fontReg, color: C_MUTED }); dy -= 11;
-      });
-      wrapLines('Wait: ' + (tl.directWait || ''), hasFT ? 46 : 90).forEach(ln => {
+      [...dIntakeLines, ...dPrepLines, ...dWaitLines].forEach(ln => {
         page.drawText(ln, { x: tableLeft + 10, y: dy, size: 7.8, font: fontReg, color: C_MUTED }); dy -= 11;
       });
 
@@ -964,10 +904,7 @@
         page.drawRectangle({ x: fxX, y: curY - tlCardH, width: tlCardW, height: tlCardH, color: C_BLUE });
         page.drawText('Fast Track Timeline (Recommended)', { x: fxX + 10, y: curY - 16, size: 9, font: fontBold, color: C_WHITE });
         let fy = curY - 30;
-        wrapLines(tl.ftStart || '', 46).forEach(ln => {
-          page.drawText(ln, { x: fxX + 10, y: fy, size: 7.8, font: fontReg, color: C_WHITE }); fy -= 11;
-        });
-        wrapLines(tl.ftMove || '', 46).forEach(ln => {
+        [...fStartLines, ...fMoveLines].forEach(ln => {
           page.drawText(ln, { x: fxX + 10, y: fy, size: 7.8, font: fontReg, color: C_WHITE }); fy -= 11;
         });
         page.drawText('No long idle wait - study begins now.', { x: fxX + 10, y: fy - 2, size: 7.8, font: fontBold, color: C_WHITE });
@@ -1049,19 +986,82 @@
     // In-Card Delivery Form
     const quickForm = $('calcQuickLeadForm');
     const quickSuccess = $('calcQuickSuccess');
+    const calcPhoneInput = $('calc_phone');
+    const calcPhoneCode = $('calc_phone_code');
+    const calcFormError = $('calcFormError');
+
+    function showCalcError(msg, focusEl) {
+      if (calcFormError) {
+        calcFormError.textContent = msg;
+        calcFormError.style.display = 'block';
+      } else {
+        alert(msg);
+      }
+      if (focusEl) focusEl.focus();
+    }
+
+    function clearCalcError() {
+      if (calcFormError) {
+        calcFormError.textContent = '';
+        calcFormError.style.display = 'none';
+      }
+    }
+
+    if (calcPhoneInput) {
+      calcPhoneInput.addEventListener('input', () => {
+        calcPhoneInput.value = calcPhoneInput.value.replace(/\D/g, '');
+        clearCalcError();
+      });
+    }
+
+    if (calcPhoneCode && calcPhoneInput) {
+      calcPhoneCode.addEventListener('change', () => {
+        clearCalcError();
+        if (calcPhoneCode.value === '+91') {
+          calcPhoneInput.maxLength = 10;
+          calcPhoneInput.pattern = '[6-9][0-9]{9}';
+          calcPhoneInput.placeholder = '10-digit mobile number';
+        } else {
+          calcPhoneInput.maxLength = 15;
+          calcPhoneInput.pattern = '[0-9]{7,15}';
+          calcPhoneInput.placeholder = '7–15 digit mobile number';
+        }
+      });
+    }
+
     if (quickForm && quickSuccess) {
+      quickForm.setAttribute('novalidate', 'novalidate');
       quickForm.addEventListener('submit', function (e) {
         e.preventDefault();
+        clearCalcError();
+
         const fd = new FormData(quickForm);
-        const phone = String(fd.get('phone') || '').trim();
+        const phone = String(fd.get('phone') || '').replace(/\D/g, '').trim();
         const phoneCode = String(fd.get('phone_code') || '+91').trim();
         const name = String(fd.get('name') || '').trim();
         const email = String(fd.get('email') || '').trim();
         const country = S.country || 'Canada';
         const isOther = (country === 'Other');
 
-        if (phone.length < 7 || phone.length > 12) {
-          alert('Please enter a valid mobile number');
+        if (name.length < 2) {
+          showCalcError('Please enter your full name (at least 2 characters).', $('calc_name'));
+          return;
+        }
+
+        if (phoneCode === '+91') {
+          if (!/^[6-9][0-9]{9}$/.test(phone)) {
+            showCalcError('Please enter a valid 10-digit Indian WhatsApp number (starting with 6–9).', calcPhoneInput);
+            return;
+          }
+        } else {
+          if (!/^[0-9]{7,15}$/.test(phone)) {
+            showCalcError('Please enter a valid 7–15 digit mobile number.', calcPhoneInput);
+            return;
+          }
+        }
+
+        if (email && !/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(email)) {
+          showCalcError('Please enter a valid email address.', $('calc_email'));
           return;
         }
 
@@ -1197,7 +1197,6 @@
       'usa': 'USA',
       'france': 'France',
       'finland': 'Finland',
-      'ireland': 'Ireland',
       'other': 'Other'
     };
     const cName = map[String(cKey).toLowerCase()] || 'Canada';
@@ -1729,12 +1728,23 @@
           intro.classList.remove('is-animating');
         }
         if (video) {
+          video.playsInline = true;
           video.play().then(() => {
             updatePlayPauseState(true);
-          }).catch(err => {
-            console.warn('Auto-play prevented:', err);
-            updatePlayPauseState(false);
-            if (centerPlay) centerPlay.classList.add('is-visible');
+          }).catch(() => {
+            // Fallback to muted autoplay if browser blocks unmuted play after 1.45s intro
+            video.muted = true;
+            if (muteBtn) {
+              const mIcon = muteBtn.querySelector('i');
+              if (mIcon) mIcon.className = 'fa-solid fa-volume-xmark';
+            }
+            video.play().then(() => {
+              updatePlayPauseState(true);
+            }).catch(err => {
+              console.warn('Auto-play prevented:', err);
+              updatePlayPauseState(false);
+              if (centerPlay) centerPlay.classList.add('is-visible');
+            });
           });
         }
       }, 1450);
@@ -1905,6 +1915,8 @@
     let isInView = false;
     let activeMobileVid = inlineVideos[0];
     let isSoundOn = false;
+    let autoplayDelayTimer = null;
+    const AUTOPLAY_DELAY_MS = 2000;
 
     function syncMuteButtons() {
       muteBtns.forEach(btn => {
@@ -1991,36 +2003,61 @@
       return window.innerWidth <= 640;
     }
 
+    function clearAutoplayDelay() {
+      if (autoplayDelayTimer) {
+        clearTimeout(autoplayDelayTimer);
+        autoplayDelayTimer = null;
+      }
+    }
+
     function syncActivePlayback() {
       isInView = checkSectionInView();
       if (!isInView || document.body.classList.contains('uy-modal-open')) {
+        clearAutoplayDelay();
         inlineVideos.forEach(pauseVideo);
         return;
       }
       if (isMobileCarousel()) {
+        const targetVid = activeMobileVid;
         inlineVideos.forEach(vid => {
-          if (vid === activeMobileVid) {
+          if (vid !== targetVid) {
+            pauseVideo(vid);
+          } else if (!vid.paused && vid.closest('.uy-visual')?.classList.contains('is-playing')) {
+            vid.muted = !isSoundOn;
+          }
+        });
+        if (targetVid && (targetVid.paused || !targetVid.closest('.uy-visual')?.classList.contains('is-playing'))) {
+          clearAutoplayDelay();
+          autoplayDelayTimer = setTimeout(() => {
+            autoplayDelayTimer = null;
+            if (isInView && !document.body.classList.contains('uy-modal-open') && activeMobileVid === targetVid) {
+              playVideo(targetVid);
+            }
+          }, AUTOPLAY_DELAY_MS);
+        }
+      } else {
+        const needsStart = inlineVideos.some(vid => vid.paused || !vid.closest('.uy-visual')?.classList.contains('is-playing'));
+        if (!needsStart) {
+          inlineVideos.forEach(vid => { vid.muted = !isSoundOn; });
+          return;
+        }
+        clearAutoplayDelay();
+        autoplayDelayTimer = setTimeout(() => {
+          autoplayDelayTimer = null;
+          if (!isInView || document.body.classList.contains('uy-modal-open')) return;
+          inlineVideos.forEach(vid => {
             if (vid.paused || !vid.closest('.uy-visual')?.classList.contains('is-playing')) {
               playVideo(vid);
             } else {
               vid.muted = !isSoundOn;
             }
-          } else {
-            pauseVideo(vid);
-          }
-        });
-      } else {
-        inlineVideos.forEach(vid => {
-          if (vid.paused || !vid.closest('.uy-visual')?.classList.contains('is-playing')) {
-            playVideo(vid);
-          } else {
-            vid.muted = !isSoundOn;
-          }
-        });
+          });
+        }, AUTOPLAY_DELAY_MS);
       }
     }
 
     function pauseAll() {
+      clearAutoplayDelay();
       inlineVideos.forEach(pauseVideo);
     }
 
@@ -2057,7 +2094,11 @@
           const p = v.play();
           if (p && typeof p.then === 'function') {
             p.then(() => {
-              if (isMobileCarousel() && v !== activeMobileVid) {
+              if (!v.closest('.uy-visual')?.classList.contains('is-playing')) {
+                v.pause();
+                const vis = v.closest('.uy-visual');
+                if (vis) vis.classList.remove('is-playing');
+              } else if (isMobileCarousel() && v !== activeMobileVid) {
                 v.pause();
                 const vis = v.closest('.uy-visual');
                 if (vis) vis.classList.remove('is-playing');

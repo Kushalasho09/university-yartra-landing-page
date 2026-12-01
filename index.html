@@ -254,8 +254,8 @@
         <!-- Calculator CTA Stage (Clay Student + Calculate My Cost Button) -->
         <div class="calc-cta-stage" id="calcCtaStage">
           <img
-            src="assets/images/calc-student-doubtful.png"
-            alt="Doubtful student sitting on a bench deciding between Canada, Germany, United Kingdom, Australia, United States, France, and Finland"
+            src="assets/images/calc-student-doubtful.png?v=calc_hand"
+            alt="Doubtful student sitting on a bench holding a calculator and deciding between Canada, Germany, United Kingdom, Australia, United States, France, and Finland"
             class="calc-cta-img"
             width="1200"
             height="895"
@@ -504,16 +504,6 @@
                 </span>
                 <span class="c-name">Finland</span>
               </button>
-              <button class="wiz-opt" type="button" data-k="country" data-v="Ireland">
-                <span class="flag flag-badge">
-                  <svg class="flag-svg" viewBox="0 0 32 32" xmlns="http://www.w3.org/2000/svg">
-                    <path d="M0 0H11V32H0Z" fill="#169B62" />
-                    <path d="M11 0H21V32H11Z" fill="#FFFFFF" />
-                    <path d="M21 0H32V32H21Z" fill="#FF883E" />
-                  </svg>
-                </span>
-                <span class="c-name">Ireland</span>
-              </button>
               <button class="wiz-opt" type="button" data-k="country" data-v="Other">
                 <span class="flag flag-badge">
                   <svg class="flag-svg" viewBox="0 0 32 32" xmlns="http://www.w3.org/2000/svg">
@@ -553,6 +543,21 @@
                   </div>
                 </div>
               </button>
+              <button class="wiz-opt" type="button" data-k="timeline" data-v="spring-2027">
+                <div class="opt-icon">
+                  <svg class="sticker-icon" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <rect x="7" y="9" width="26" height="24" rx="4" fill="#FFFDF5" stroke="#0A1230"
+                      stroke-width="2.2" />
+                    <path d="M7 16H33" stroke="#0A1230" stroke-width="2" />
+                    <line x1="13" y1="5" x2="13" y2="10" stroke="#0A1230" stroke-width="2.6" stroke-linecap="round" />
+                    <line x1="27" y1="5" x2="27" y2="10" stroke="#0A1230" stroke-width="2.6" stroke-linecap="round" />
+                    <circle cx="20" cy="24" r="3" fill="#C8FF3E" stroke="#0A1230" stroke-width="1.5" />
+                  </svg>
+                </div>
+                <div class="opt-body">
+                  <strong>Spring 2027 <span class="intake-date-range">(Mar–Apr–May)</span></strong>
+                </div>
+              </button>
               <button class="wiz-opt on" type="button" data-k="timeline" data-v="fall-2027">
                 <div class="opt-icon">
                   <svg class="sticker-icon" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
@@ -569,13 +574,10 @@
                   </svg>
                 </div>
                 <div class="opt-body">
-                  <div class="intake-title-row">
-                    <strong>Fall 2027 <span class="intake-date-range">(Sep–Oct)</span></strong>
-                    <span class="badge-mini badge-inline-main">Main Intake</span>
-                  </div>
+                  <strong>Fall 2027 <span class="intake-date-range">(Aug–Sep–Oct)</span></strong>
                 </div>
               </button>
-              <button class="wiz-opt" type="button" data-k="timeline" data-v="jan-2028">
+              <button class="wiz-opt" type="button" data-k="timeline" data-v="winter-2028">
                 <div class="opt-icon">
                   <svg class="sticker-icon" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
                     <rect x="7" y="9" width="26" height="24" rx="4" fill="#FFFDF5" stroke="#0A1230"
@@ -583,11 +585,11 @@
                     <path d="M7 16H33" stroke="#0A1230" stroke-width="2" />
                     <line x1="13" y1="5" x2="13" y2="10" stroke="#0A1230" stroke-width="2.6" stroke-linecap="round" />
                     <line x1="27" y1="5" x2="27" y2="10" stroke="#0A1230" stroke-width="2.6" stroke-linecap="round" />
-                    <circle cx="20" cy="24" r="3" fill="#C8FF3E" stroke="#0A1230" stroke-width="1.5" />
+                    <circle cx="20" cy="24" r="3" fill="#FFDC33" stroke="#0A1230" stroke-width="1.5" />
                   </svg>
                 </div>
                 <div class="opt-body">
-                  <strong>January 2028</strong>
+                  <strong>Winter 2028 <span class="intake-date-range">(Jan–Feb)</span></strong>
                 </div>
               </button>
             </div>
@@ -705,7 +707,7 @@
                       <option value="+65">+65 (SG)</option>
                     </select>
                     <input class="fi-phone" name="phone" id="calc_phone" type="tel" inputmode="numeric"
-                      pattern="[0-9]{7,12}" maxlength="10" placeholder="10-digit mobile number" required
+                      pattern="[6-9][0-9]{9}" maxlength="10" placeholder="10-digit mobile number" required
                       autocomplete="tel" />
                   </div>
                 </div>
@@ -716,6 +718,8 @@
                   <input class="fi-dark" name="email" id="calc_email" type="email" placeholder="name@example.com"
                     autocomplete="email" />
                 </div>
+
+                <div id="calcFormError" role="alert" style="display:none;color:#DC2626;background:#FEF2F2;border:1px solid #FECACA;border-radius:8px;padding:7px 10px;font-size:0.78rem;font-weight:700;text-align:center;"></div>
 
                 <button class="btn btn-lime btn-block calc-submit-btn" type="submit" id="calcQuickSubmitBtn">
                   <i class="fa-solid fa-lock-open"></i> <span>Download Free Canada Cost Guide</span>
@@ -775,14 +779,14 @@
           <div class="dest-card">
             <div class="dest-img-wrap">
               <img src="assets/images/country/germany.jpg" alt="Study in Germany" loading="lazy" />
-              <span class="dest-badge">Low / Zero Tuition</span>
+              <span class="dest-badge">18 months job-search permit</span>
             </div>
             <div class="dest-body">
               <h3>GERMANY</h3>
               <p>Top technical universities, English-taught degrees and strong engineering &amp; IT industry.</p>
               <div class="dest-stats">
-                <div><span>Tuition Fees</span><b>€0 – €15,000/yr</b></div>
-                <div><span>Blocked Account</span><b>€11,904/yr</b></div>
+                <div><span>Tuition Fees</span><b>Up to €15K/yr</b></div>
+                <div><span>Blocked Account</span><b>€11.9K/yr</b></div>
               </div>
               <button class="btn btn-primary" onclick="startCountryGuide('germany')">Get Germany Guide</button>
             </div>
@@ -799,7 +803,7 @@
               <p>Clear post-graduation work routes, top co-op programs and high quality of life.</p>
               <div class="dest-stats">
                 <div><span>Tuition Fees</span><b>CAD 23K – 30K/yr</b></div>
-                <div><span>IRCC GIC Living</span><b>CAD 23,448/yr</b></div>
+                <div><span>IRCC GIC Living</span><b>CAD 23.4K/yr</b></div>
               </div>
               <button class="btn btn-primary" onclick="startCountryGuide('canada')">Get Canada Guide</button>
             </div>
@@ -809,14 +813,14 @@
           <div class="dest-card">
             <div class="dest-img-wrap">
               <img src="assets/images/country/uk.jpg" alt="Study in United Kingdom" loading="lazy" />
-              <span class="dest-badge">1-Year Masters</span>
+              <span class="dest-badge">18 months PSW</span>
             </div>
             <div class="dest-body">
               <h3>UNITED KINGDOM</h3>
               <p>Accelerated 1-year Master's, top 100 global universities and 2-year Graduate Route.</p>
               <div class="dest-stats">
-                <div><span>Tuition Fees</span><b>£20,000 – £28,000/yr</b></div>
-                <div><span>UKVI Living</span><b>£10,827/yr</b></div>
+                <div><span>Tuition Fees</span><b>£20K – £28K/yr</b></div>
+                <div><span>UKVI Living</span><b>£10.8K/yr</b></div>
               </div>
               <button class="btn btn-primary" onclick="startCountryGuide('uk')">Get UK Guide</button>
             </div>
@@ -833,7 +837,7 @@
               <p>Group of Eight institutions, high global employability and post-study work rights.</p>
               <div class="dest-stats">
                 <div><span>Tuition Fees</span><b>AUD 30K – 35K/yr</b></div>
-                <div><span>Official Funds</span><b>AUD 29,710/yr</b></div>
+                <div><span>Official Funds</span><b>AUD 29.7K/yr</b></div>
               </div>
               <button class="btn btn-primary" onclick="startCountryGuide('australia')">Get Australia Guide</button>
             </div>
@@ -849,8 +853,8 @@
               <h3>UNITED STATES</h3>
               <p>World-leading research universities, Silicon Valley ties and 3-year STEM OPT.</p>
               <div class="dest-stats">
-                <div><span>Tuition Fees</span><b>$22,000 – $26,000/yr</b></div>
-                <div><span>Living Cost</span><b>$18,000/yr</b></div>
+                <div><span>Tuition Fees</span><b>$22K – $26K/yr</b></div>
+                <div><span>Living Cost</span><b>$18K/yr</b></div>
               </div>
               <button class="btn btn-primary" onclick="startCountryGuide('usa')">Get USA Guide</button>
             </div>
@@ -860,14 +864,14 @@
           <div class="dest-card">
             <div class="dest-img-wrap">
               <img src="assets/images/country/france.jpg" alt="Study in France" loading="lazy" />
-              <span class="dest-badge">Affordable Degrees</span>
+              <span class="dest-badge">Up to 24 mo PSW</span>
             </div>
             <div class="dest-body">
               <h3>FRANCE</h3>
               <p>Elite grandes écoles, European business centers and heavily subsidized tuition.</p>
               <div class="dest-stats">
-                <div><span>Tuition Fees</span><b>€12,000 – €18,000/yr</b></div>
-                <div><span>Living Cost</span><b>€12,000/yr</b></div>
+                <div><span>Tuition Fees</span><b>€12K – €18K/yr</b></div>
+                <div><span>Living Cost</span><b>€12K/yr</b></div>
               </div>
               <button class="btn btn-primary" onclick="startCountryGuide('france')">Get France Guide</button>
             </div>
@@ -883,8 +887,8 @@
               <h3>FINLAND</h3>
               <p>World #1 education ranking, high innovation index and 2-year stay back residence.</p>
               <div class="dest-stats">
-                <div><span>Tuition Fees</span><b>€11,500 – €13,500/yr</b></div>
-                <div><span>Living Cost</span><b>€12,000/yr</b></div>
+                <div><span>Tuition Fees</span><b>€11.5K – €13.5K/yr</b></div>
+                <div><span>Living Cost</span><b>€12K/yr</b></div>
               </div>
               <button class="btn btn-primary" onclick="startCountryGuide('finland')">Get Finland Guide</button>
             </div>
@@ -1047,7 +1051,7 @@
         </div>
         <div class="uy-grid">
           <!-- Unnati Parekh Card -->
-          <article class="uy-card" data-story="unnati" data-story-name="Unnati" data-story-video="assets/videos/unnati-journey.mp4" aria-label="Unnati Parekh's student journey">
+          <article class="uy-card" data-story="unnati" data-story-name="Unnati" data-story-video="assets/videos/unnati-journey.mp4?v=3" aria-label="Unnati Parekh's student journey">
             <div class="uy-story">
               <div class="uy-story-top">
                 <span class="uy-story-label">Unnati's Journey · Canada</span>
@@ -1055,8 +1059,8 @@
               <div class="uy-visual" role="button" tabindex="0" aria-label="Play Unnati's Story Video">
                 <img src="assets/images/consultation-unnati.jpg"
                   alt="Unnati Parekh online counselling consultation with University Yatra" class="uy-meet-img" />
-                <video class="uy-inline-video" src="assets/videos/unnati-journey.mp4"
-                  poster="assets/images/consultation-unnati.jpg" autoplay muted loop playsinline preload="auto"
+                <video class="uy-inline-video" src="assets/videos/unnati-journey.mp4?v=3"
+                  poster="assets/images/consultation-unnati.jpg" muted loop playsinline preload="auto"
                   aria-hidden="true"></video>
                 <button type="button" class="uy-inline-mute-btn" aria-label="Toggle sound">
                   <i class="fa-solid fa-volume-xmark" aria-hidden="true"></i>
@@ -1076,7 +1080,7 @@
           </article>
 
           <!-- Tauheed Khan Card -->
-          <article class="uy-card" data-story="tauheed" data-story-name="Tauheed" data-story-video="assets/videos/tauheed-journey.mp4" aria-label="Tauheed Khan's student journey">
+          <article class="uy-card" data-story="tauheed" data-story-name="Tauheed" data-story-video="assets/videos/tauheed-journey.mp4?v=2" aria-label="Tauheed Khan's student journey">
             <div class="uy-story">
               <div class="uy-story-top">
                 <span class="uy-story-label">Tauheed's Journey · Canada</span>
@@ -1084,8 +1088,8 @@
               <div class="uy-visual" role="button" tabindex="0" aria-label="Play Tauheed's Story Video">
                 <img src="assets/images/consultation-tauheed.jpg"
                   alt="Tauheed Khan online academic counselling consultation with University Yatra" class="uy-meet-img" />
-                <video class="uy-inline-video" src="assets/videos/tauheed-journey.mp4"
-                  poster="assets/images/consultation-tauheed.jpg" autoplay muted loop playsinline preload="auto"
+                <video class="uy-inline-video" src="assets/videos/tauheed-journey.mp4?v=2"
+                  poster="assets/images/consultation-tauheed.jpg" muted loop playsinline preload="auto"
                   aria-hidden="true"></video>
                 <button type="button" class="uy-inline-mute-btn" aria-label="Toggle sound">
                   <i class="fa-solid fa-volume-xmark" aria-hidden="true"></i>
@@ -1545,6 +1549,13 @@
 
     <!-- Frame Copyright Note -->
     <div class="footer-copyright-wrap">
+      <nav class="footer-policy-links" aria-label="Legal Policies">
+        <a href="refund-policy.html">Refund Policy</a>
+        <span class="footer-policy-dot" aria-hidden="true">·</span>
+        <a href="privacy-policy.html">Privacy Policy</a>
+        <span class="footer-policy-dot" aria-hidden="true">·</span>
+        <a href="terms-and-conditions.html">Terms &amp; Conditions</a>
+      </nav>
       <div class="footer-copyright-line">
         &copy; <span id="yearVal">2026</span> University Yatra is a brand of Future Yatra Private Limited. All rights reserved.
         <button type="button" id="footerSeeMoreBtn" class="footer-seemore-btn" aria-expanded="false" aria-controls="footerLegalDisclaimer">
